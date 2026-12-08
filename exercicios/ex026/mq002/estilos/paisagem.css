@@ -1,1 +1,9 @@
-@charset "UFTF-8"
+@charset "UTF-8";
+
+/* aparencia deitado (landscape) */
+
+body{
+    background-image:url(../imagens/cev-landscape.jpg);
+    background-position: left bottom;
+}
+
